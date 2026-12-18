@@ -83,7 +83,7 @@ function App() {
       </nav>
 
       {/* HERO SECTION */}
-      <section className="hero-section" id="home">
+      <section className="hero" id="home">
 
         <div className="hero-content">
 
