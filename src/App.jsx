@@ -139,7 +139,7 @@ function App() {
           <div className="profile-glow">
             <div className="profile-circle">
               <img
-                src="/profile.webp"
+                src="/profile.png"
                 alt="P. Parthasarathi - AI and Data Science Student"
                 className="profile-photo"
               />
