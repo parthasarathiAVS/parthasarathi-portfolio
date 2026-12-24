@@ -140,9 +140,8 @@ function App() {
             <div className="profile-circle">
               <img
                 src="/profile.webp"
-                alt="P. Parthasarathi, AI and Data Science student"
+                alt="P. Parthasarathi - AI and Data Science Student"
                 className="profile-photo"
-                fetchPriority="high"
               />
             </div>
           </div>
