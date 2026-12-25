@@ -5,6 +5,8 @@ import {
   Code2,
   BriefcaseBusiness,
   Mail,
+  Phone,
+  MessageCircle,
   Award,
   Users,
   ArrowDown,
@@ -139,9 +141,10 @@ function App() {
           <div className="profile-glow">
             <div className="profile-circle">
               <img
-                src="/profile.png"
-                alt="P. Parthasarathi - AI and Data Science Student"
+                src="/profile.webp"
+                alt="P. Parthasarathi, AI and Data Science student"
                 className="profile-photo"
+                fetchPriority="high"
               />
             </div>
           </div>
@@ -533,6 +536,27 @@ function App() {
               <div>
                 <span>Email Me</span>
                 <h4>sarathi1881@gmail.com</h4>
+              </div>
+            </a>
+
+            <a href="tel:+918428301881" className="contact-item">
+              <Phone />
+              <div>
+                <span>Mobile Number</span>
+                <h4>+91 84283 01881</h4>
+              </div>
+            </a>
+
+            <a
+              href="https://wa.me/918428301881"
+              target="_blank"
+              rel="noreferrer"
+              className="contact-item"
+            >
+              <MessageCircle />
+              <div>
+                <span>WhatsApp</span>
+                <h4>Chat with Me</h4>
               </div>
             </a>
 
